@@ -1,0 +1,90 @@
+{
+  "features": [
+    "profil",
+    "frequence",
+    "canal",
+    "prise_en_charge",
+    "resolution",
+    "communication",
+    "suivi",
+    "salles_reunion",
+    "reseau",
+    "materiel"
+  ],
+  "modalites": {
+    "profil": [
+      "Chef de projet",
+      "Développeur",
+      "Manager fonctionnel"
+    ],
+    "frequence": [
+      "Environ une fois par mois",
+      "Environ une fois par semaine",
+      "Plusieurs fois par semaine",
+      "Rarement"
+    ],
+    "canal": [
+      "E-mail",
+      "Portail GLPI",
+      "Sur place (bureau du support)",
+      "Téléphone / Teams"
+    ]
+  },
+  "jeu_features": "sans_qualite_support",
+  "modele": "regression_logistique",
+  "justification": "jeu sans qualite_support retenu (meilleur F1 macro CV 0.758 >= baseline + 0.10 = 0.447) ; regression_logistique a le meilleur F1 macro CV (0.758).",
+  "hyperparametres": {
+    "C": 0.01
+  },
+  "seuil": 0.5,
+  "classes": {
+    "0": "non satisfait",
+    "1": "satisfait"
+  },
+  "definition_cible": "cible = 1 si satisfaction >= 4 (satisfait), 0 si satisfaction <= 3 (non satisfait)",
+  "metriques_cv": {
+    "f1_macro_moy": 0.7584073486619485,
+    "f1_macro_std": 0.028677176680112743,
+    "precision_macro_moy": 0.7693990941050293,
+    "precision_macro_std": 0.034465425693846516,
+    "recall_macro_moy": 0.7582921492479178,
+    "recall_macro_std": 0.027996972218652206,
+    "roc_auc_moy": 0.8465972627953245,
+    "roc_auc_std": 0.033886747872562364,
+    "accuracy_moy": 0.7622263623660922,
+    "accuracy_std": 0.029770439614875795
+  },
+  "metriques_test": {
+    "seuil": 0.5,
+    "n": 143,
+    "f1_macro": 0.8243156911887561,
+    "precision_macro": 0.8246753246753247,
+    "rappel_macro": 0.8240377062058131,
+    "precision_par_classe": {
+      "non satisfait": 0.8181818181818182,
+      "satisfait": 0.8311688311688312
+    },
+    "rappel_par_classe": {
+      "non satisfait": 0.8059701492537313,
+      "satisfait": 0.8421052631578947
+    },
+    "roc_auc": 0.8955223880597015,
+    "accuracy": 0.8251748251748252,
+    "matrice_confusion": [
+      [
+        54,
+        13
+      ],
+      [
+        12,
+        64
+      ]
+    ]
+  },
+  "n_train": 568,
+  "n_test": 143,
+  "random_state": 42,
+  "version_sklearn": "1.9.1",
+  "version_python": "3.12.10",
+  "date": "2026-11-19"
+}

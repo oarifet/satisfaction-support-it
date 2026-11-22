@@ -1,0 +1,13 @@
+.venv/
+data/raw/
+dist/
+build/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+*.spec
+archive/
+~$*
+.pytest_cache/
+*.docx.tmp

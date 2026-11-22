@@ -1,0 +1,712 @@
+﻿profil,frequence,canal,prise_en_charge,resolution,communication,suivi,salles_reunion,reseau,materiel,qualite_support,satisfaction,reutilisation,commentaire,cible
+Développeur,Environ une fois par semaine,Portail GLPI,3,2,2,2,2,3,3,3,3,3,"Pas de problème majeur, mais peu de retours après la clôture des tickets.",0
+Développeur,Environ une fois par mois,Téléphone / Teams,3,2,2,3,2,2,3,2,3,3,,0
+Manager fonctionnel,Environ une fois par semaine,Sur place (bureau du support),4,4,4,3,3,3,2,3,3,3,,0
+Développeur,Environ une fois par mois,Téléphone / Teams,5,4,2,3,3,3,4,3,3,4,"Pas de problème majeur, mais peu de retours après la clôture des tickets.",0
+Développeur,Rarement,Téléphone / Teams,2,2,2,4,3,3,2,3,3,3,,0
+Développeur,Environ une fois par semaine,Portail GLPI,5,4,5,5,4,4,5,4,5,4,Suggestion : envoyer des notifications automatiques à chaque changement de statut.,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,4,2,4,2,3,2,3,4,4,3,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,4,5,3,4,3,4,4,4,4,3,,1
+Chef de projet,Environ une fois par mois,Téléphone / Teams,3,2,3,3,3,2,3,3,3,3,Mettre en place un suivi plus visible des tickets en cours.,0
+Développeur,Environ une fois par semaine,Portail GLPI,3,2,3,4,3,3,2,3,3,3,Prévoir un support plus disponible en début de matinée.,0
+Développeur,Plusieurs fois par semaine,Portail GLPI,4,3,4,4,4,4,4,3,3,3,"Moyennement satisfait, les délais varient beaucoup.",0
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,4,5,5,4,4,5,5,5,4,"Satisfait du support, continuez ainsi.",1
+Développeur,Rarement,Téléphone / Teams,3,5,4,3,3,2,3,4,4,3,Très bon accueil et réponses rapides sur le portail.,1
+Développeur,Environ une fois par semaine,Portail GLPI,3,3,3,3,3,2,4,2,2,2,,0
+Développeur,Environ une fois par mois,E-mail,5,5,4,4,5,5,5,5,5,4,"Service de qualité, les techniciens sont courtois et compétents.",1
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,3,5,2,3,2,2,2,4,4,2,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,4,3,2,3,2,4,4,3,3,,0
+Développeur,Rarement,Téléphone / Teams,5,5,4,4,2,3,3,4,4,4,"Problèmes résolus rapidement, bonne communication.",1
+Développeur,Environ une fois par semaine,Portail GLPI,4,2,4,4,2,3,2,3,4,3,Mettre en place un suivi plus visible des tickets en cours.,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,3,4,5,4,3,3,4,4,4,3,,1
+Développeur,Rarement,Téléphone / Teams,3,2,2,3,3,3,2,3,3,3,,0
+Développeur,Environ une fois par mois,Téléphone / Teams,4,4,4,4,4,5,4,4,4,4,"Équipe réactive et à l'écoute, merci pour votre aide.",1
+Développeur,Environ une fois par semaine,Portail GLPI,2,2,4,4,4,2,3,4,3,2,Améliorer la réservation et le contrôle des salles de réunion.,0
+Développeur,Environ une fois par mois,Portail GLPI,4,5,5,4,4,3,4,5,5,4,Interventions rapides et professionnelles.,1
+Développeur,Environ une fois par mois,Portail GLPI,3,3,2,3,3,3,3,3,3,1,"Correct dans l'ensemble, peut mieux faire sur la communication.",0
+Développeur,Environ une fois par mois,Portail GLPI,4,2,2,1,2,3,2,3,3,3,"Service acceptable, mais le suivi des tickets pourrait être plus régulier.",0
+Développeur,Environ une fois par mois,E-mail,3,3,4,3,3,3,3,3,3,4,"Le support fait le travail, des améliorations restent possibles.",0
+Développeur,Plusieurs fois par semaine,E-mail,5,2,5,3,1,4,4,4,4,4,Bonne prise en charge des demandes urgentes.,1
+Développeur,Environ une fois par semaine,Portail GLPI,4,3,4,4,4,3,4,4,4,4,,1
+Manager fonctionnel,Rarement,Portail GLPI,4,3,4,4,4,4,4,4,5,1,"RAS, très satisfait du service.",1
+Chef de projet,Environ une fois par semaine,Portail GLPI,2,4,4,3,3,3,4,4,4,4,,1
+Développeur,Rarement,Portail GLPI,4,3,3,2,4,2,3,3,3,4,,0
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,5,3,4,4,4,2,4,4,3,3,,0
+Développeur,Environ une fois par mois,Portail GLPI,4,4,4,5,4,3,3,5,5,4,Mettre en place un suivi plus visible des tickets en cours.,1
+Développeur,Environ une fois par mois,Téléphone / Teams,3,4,4,3,2,3,3,3,3,3,"Pas de problème majeur, mais peu de retours après la clôture des tickets.",0
+Développeur,Environ une fois par semaine,Portail GLPI,3,3,3,2,2,2,2,3,2,1,Prévoir un support plus disponible en début de matinée.,0
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,3,4,5,3,1,4,4,3,2,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,0
+Chef de projet,Environ une fois par semaine,Portail GLPI,3,4,3,3,3,3,3,2,2,2,"Manque de suivi sur les tickets, peu de mises à jour.",0
+Développeur,Environ une fois par mois,Portail GLPI,3,2,3,3,3,3,3,3,3,1,Suggestion : envoyer des notifications automatiques à chaque changement de statut.,0
+Manager fonctionnel,Rarement,Téléphone / Teams,4,3,4,3,3,3,4,3,3,3,"Moyennement satisfait, les délais varient beaucoup.",0
+Développeur,Environ une fois par semaine,Portail GLPI,5,5,4,4,4,5,4,4,3,3,"Globalement correct, quelques délais de résolution à améliorer.",0
+Développeur,Rarement,E-mail,3,3,4,2,3,3,2,3,3,3,"Correct dans l'ensemble, peut mieux faire sur la communication.",0
+Développeur,Environ une fois par mois,Portail GLPI,4,4,3,5,3,4,4,4,4,3,,1
+Développeur,Environ une fois par semaine,Portail GLPI,4,4,3,3,2,3,3,4,4,4,"Service de qualité, les techniciens sont courtois et compétents.",1
+Chef de projet,Environ une fois par mois,E-mail,2,4,3,3,4,2,3,3,3,2,,0
+Développeur,Rarement,E-mail,5,5,5,5,4,4,5,5,5,4,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,4,3,4,5,5,4,4,3,3,3,"Pas de problème majeur, mais peu de retours après la clôture des tickets.",0
+Chef de projet,Plusieurs fois par semaine,E-mail,4,2,3,5,3,4,5,4,5,1,,1
+Développeur,Rarement,Téléphone / Teams,2,3,3,4,3,2,5,2,2,1,Les salles de réunion manquent souvent d'équipement fonctionnel.,0
+Développeur,Environ une fois par mois,Téléphone / Teams,3,4,4,3,5,4,5,3,3,3,,0
+Développeur,Environ une fois par semaine,Sur place (bureau du support),4,4,4,3,3,3,4,3,3,3,,0
+Développeur,Environ une fois par mois,Sur place (bureau du support),3,4,3,3,2,4,3,4,5,4,,1
+Développeur,Rarement,Téléphone / Teams,4,4,3,4,3,3,4,3,3,3,Mettre en place un suivi plus visible des tickets en cours.,0
+Chef de projet,Environ une fois par semaine,Téléphone / Teams,4,3,5,4,3,4,4,4,4,4,Interventions rapides et professionnelles.,1
+Développeur,Environ une fois par mois,Téléphone / Teams,3,4,4,4,4,5,4,5,5,4,,1
+Manager fonctionnel,Rarement,E-mail,3,4,4,5,3,3,5,4,4,3,,1
+Développeur,Environ une fois par mois,Portail GLPI,5,4,4,4,5,3,4,4,4,4,,1
+Développeur,Environ une fois par mois,Portail GLPI,4,4,3,5,4,4,5,4,4,4,"Problèmes résolus rapidement, bonne communication.",1
+Développeur,Plusieurs fois par semaine,Sur place (bureau du support),2,3,5,2,2,3,1,3,4,1,,1
+Chef de projet,Environ une fois par mois,Téléphone / Teams,4,4,5,3,3,3,4,3,4,3,,1
+Chef de projet,Environ une fois par semaine,Portail GLPI,4,4,3,3,3,3,4,3,3,3,,0
+Chef de projet,Environ une fois par mois,Téléphone / Teams,5,5,5,4,4,5,5,4,4,4,,1
+Manager fonctionnel,Environ une fois par mois,Portail GLPI,4,4,3,4,2,4,3,4,4,4,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,3,1,3,3,1,2,3,3,3,2,Mettre en place un suivi plus visible des tickets en cours.,0
+Développeur,Plusieurs fois par semaine,Portail GLPI,4,3,5,3,4,4,4,4,3,3,,0
+Chef de projet,Environ une fois par mois,E-mail,5,5,4,4,4,5,5,5,5,4,,1
+Développeur,Plusieurs fois par semaine,E-mail,3,3,5,3,3,3,4,4,4,4,,1
+Développeur,Environ une fois par mois,E-mail,4,3,1,2,2,2,3,2,2,3,"Communication insuffisante, on ne sait pas où en est la demande.",0
+Développeur,Environ une fois par semaine,Téléphone / Teams,3,5,5,3,3,2,4,3,3,2,,0
+Chef de projet,Rarement,Sur place (bureau du support),3,5,3,4,5,4,3,4,5,4,,1
+Développeur,Rarement,Portail GLPI,3,3,4,3,1,3,3,3,3,2,"Le support fait le travail, des améliorations restent possibles.",0
+Développeur,Environ une fois par mois,E-mail,3,4,4,2,4,3,5,4,4,3,,1
+Développeur,Environ une fois par semaine,Sur place (bureau du support),5,2,4,3,3,2,3,3,3,4,"Le support fait le travail, des améliorations restent possibles.",0
+Développeur,Environ une fois par semaine,Portail GLPI,3,2,3,3,3,1,2,3,3,4,"Le support fait le travail, des améliorations restent possibles.",0
+Développeur,Environ une fois par mois,E-mail,4,5,4,3,4,4,5,4,4,4,,1
+Développeur,Rarement,Téléphone / Teams,5,2,4,3,3,4,3,4,3,2,,0
+Développeur,Environ une fois par mois,Portail GLPI,3,2,2,2,3,2,3,2,2,1,Temps de prise en charge trop long pour les demandes urgentes.,0
+Manager fonctionnel,Environ une fois par mois,E-mail,3,3,4,2,3,3,4,3,3,3,"Le support fait le travail, des améliorations restent possibles.",0
+Chef de projet,Environ une fois par semaine,Portail GLPI,3,3,4,2,4,3,3,4,3,3,,0
+Développeur,Environ une fois par mois,Téléphone / Teams,4,5,5,4,4,4,4,4,4,2,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,3,3,4,4,4,2,4,3,3,1,,0
+Développeur,Environ une fois par mois,Téléphone / Teams,5,3,4,3,2,3,4,4,3,4,,0
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,4,5,3,3,3,3,4,3,3,3,,0
+Développeur,Rarement,Portail GLPI,3,3,4,3,4,3,2,3,3,3,,0
+Développeur,Environ une fois par semaine,Sur place (bureau du support),4,3,5,3,4,3,5,4,4,3,Interventions rapides et professionnelles.,1
+Développeur,Plusieurs fois par semaine,E-mail,4,3,4,4,4,4,5,4,3,1,"Ça dépend des demandes : certaines sont traitées vite, d'autres plus lentement.",0
+Développeur,Rarement,Sur place (bureau du support),5,3,4,3,4,3,4,3,3,3,,0
+Chef de projet,Plusieurs fois par semaine,Portail GLPI,2,2,4,1,2,2,3,2,2,2,"Délais de résolution trop longs, il faut relancer plusieurs fois.",0
+Manager fonctionnel,Environ une fois par mois,Téléphone / Teams,3,3,4,4,4,4,5,4,4,4,Renforcer la stabilité du Wi-Fi dans les open spaces.,1
+Développeur,Environ une fois par mois,Portail GLPI,3,3,4,3,3,3,4,3,3,2,,0
+Chef de projet,Environ une fois par mois,Portail GLPI,5,5,3,5,2,4,3,5,4,3,Interventions rapides et professionnelles.,1
+Chef de projet,Environ une fois par mois,Portail GLPI,4,4,4,3,3,3,2,4,3,3,"Service acceptable, mais le suivi des tickets pourrait être plus régulier.",0
+Développeur,Environ une fois par semaine,Portail GLPI,3,3,4,3,4,3,5,3,4,3,,1
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,3,1,2,2,1,4,2,2,3,4,Prévoir un support plus disponible en début de matinée.,0
+Développeur,Environ une fois par mois,E-mail,5,5,5,4,3,4,4,5,5,4,Les explications sont claires et le suivi est correct.,1
+Développeur,Rarement,Portail GLPI,5,5,5,4,5,5,5,5,5,4,Renforcer la stabilité du Wi-Fi dans les open spaces.,1
+Chef de projet,Environ une fois par mois,E-mail,4,2,2,3,3,2,2,3,3,2,"Le support fait le travail, des améliorations restent possibles.",0
+Développeur,Plusieurs fois par semaine,E-mail,4,3,3,4,2,4,3,3,4,3,"Équipe réactive et à l'écoute, merci pour votre aide.",1
+Développeur,Environ une fois par semaine,Portail GLPI,3,4,4,4,4,3,4,3,4,4,,1
+Développeur,Plusieurs fois par semaine,E-mail,5,4,4,5,3,3,4,4,3,3,,0
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,5,2,4,4,2,3,3,3,3,,0
+Manager fonctionnel,Rarement,Portail GLPI,4,4,4,4,3,4,4,4,4,4,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,3,3,2,4,3,2,3,3,3,1,"Moyennement satisfait, les délais varient beaucoup.",0
+Chef de projet,Environ une fois par semaine,Téléphone / Teams,5,5,4,5,5,5,5,5,5,4,Suggestion : envoyer des notifications automatiques à chaque changement de statut.,1
+Développeur,Environ une fois par semaine,Portail GLPI,2,1,3,2,3,2,3,2,2,1,"Manque de suivi sur les tickets, peu de mises à jour.",0
+Développeur,Environ une fois par semaine,Portail GLPI,3,4,5,4,5,4,4,3,4,1,Merci à l'équipe pour sa disponibilité.,1
+Manager fonctionnel,Environ une fois par mois,Portail GLPI,2,2,4,4,1,3,3,3,2,3,Améliorer la réservation et le contrôle des salles de réunion.,0
+Chef de projet,Environ une fois par semaine,Portail GLPI,5,5,5,4,5,4,5,4,4,3,,1
+Chef de projet,Environ une fois par semaine,Portail GLPI,3,4,2,2,4,3,4,3,4,4,Suggestion : envoyer des notifications automatiques à chaque changement de statut.,1
+Manager fonctionnel,Environ une fois par mois,Sur place (bureau du support),5,4,5,4,4,5,5,5,4,4,Très bon accueil et réponses rapides sur le portail.,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,1,3,3,5,3,2,3,3,3,2,,0
+Développeur,Plusieurs fois par semaine,Portail GLPI,5,4,3,5,5,5,4,5,5,4,Prévoir un support plus disponible en début de matinée.,1
+Développeur,Rarement,Portail GLPI,5,3,3,3,4,2,5,3,4,4,Interventions rapides et professionnelles.,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,4,4,4,4,3,2,3,4,3,2,,0
+Développeur,Environ une fois par mois,Portail GLPI,3,3,4,3,4,3,3,4,4,3,Très bon accueil et réponses rapides sur le portail.,1
+Développeur,Environ une fois par mois,Téléphone / Teams,4,4,2,2,2,2,5,3,3,3,,0
+Chef de projet,Environ une fois par mois,Portail GLPI,3,3,4,5,3,4,2,3,3,4,,0
+Développeur,Environ une fois par semaine,E-mail,4,4,3,4,5,3,3,4,4,4,,1
+Développeur,Environ une fois par mois,E-mail,3,2,3,2,5,3,2,2,2,2,"Matériel vieillissant, les remplacements prennent trop de temps.",0
+Développeur,Environ une fois par semaine,E-mail,5,4,5,5,3,2,5,5,5,4,"Problèmes résolus rapidement, bonne communication.",1
+Chef de projet,Environ une fois par semaine,Portail GLPI,3,3,4,2,2,4,3,3,3,4,,0
+Chef de projet,Environ une fois par mois,Portail GLPI,3,3,4,4,4,4,3,3,4,3,"Problèmes résolus rapidement, bonne communication.",1
+Développeur,Environ une fois par semaine,Portail GLPI,4,4,4,4,4,3,3,4,4,3,"Équipe réactive et à l'écoute, merci pour votre aide.",1
+Manager fonctionnel,Environ une fois par mois,Portail GLPI,4,2,5,2,3,4,3,3,3,4,,0
+Développeur,Plusieurs fois par semaine,Portail GLPI,2,2,1,1,2,2,3,2,2,3,Temps de prise en charge trop long pour les demandes urgentes.,0
+Développeur,Rarement,Portail GLPI,5,4,5,4,4,4,5,4,4,4,,1
+Chef de projet,Environ une fois par mois,Téléphone / Teams,2,2,2,1,2,1,3,2,2,1,Tickets clôturés sans que le problème soit réellement résolu.,0
+Chef de projet,Environ une fois par semaine,Téléphone / Teams,3,5,5,5,4,4,5,5,5,1,"Service de qualité, les techniciens sont courtois et compétents.",1
+Développeur,Plusieurs fois par semaine,E-mail,4,2,3,2,3,4,3,2,2,3,,0
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,3,2,4,2,3,3,3,3,3,,0
+Chef de projet,Environ une fois par mois,Portail GLPI,4,4,2,4,3,3,4,3,4,4,Interventions rapides et professionnelles.,1
+Développeur,Rarement,Portail GLPI,5,5,4,4,5,5,5,5,4,3,Merci à l'équipe pour sa disponibilité.,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,3,3,4,4,5,4,4,4,4,4,,1
+Développeur,Rarement,E-mail,4,3,4,1,4,2,3,3,4,4,Suggestion : envoyer des notifications automatiques à chaque changement de statut.,1
+Développeur,Rarement,Téléphone / Teams,4,3,3,3,4,4,4,3,3,2,"Globalement correct, quelques délais de résolution à améliorer.",0
+Développeur,Environ une fois par mois,Téléphone / Teams,5,3,5,4,3,4,4,4,4,3,,1
+Développeur,Environ une fois par mois,E-mail,5,5,5,4,5,5,5,5,5,3,Mettre en place un suivi plus visible des tickets en cours.,1
+Développeur,Environ une fois par mois,E-mail,2,3,3,4,2,4,4,3,3,4,"Correct dans l'ensemble, peut mieux faire sur la communication.",0
+Développeur,Environ une fois par mois,Portail GLPI,4,4,3,3,3,2,2,3,3,2,"Ça dépend des demandes : certaines sont traitées vite, d'autres plus lentement.",0
+Développeur,Environ une fois par semaine,Portail GLPI,4,5,4,5,4,4,4,5,5,4,Les explications sont claires et le suivi est correct.,1
+Développeur,Environ une fois par semaine,Portail GLPI,4,5,5,4,4,3,5,5,4,4,Les explications sont claires et le suivi est correct.,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,5,3,4,2,2,3,2,4,4,4,,1
+Développeur,Environ une fois par mois,Sur place (bureau du support),4,4,3,3,3,5,4,4,5,4,,1
+Développeur,Plusieurs fois par semaine,Sur place (bureau du support),3,2,4,2,3,3,3,3,3,2,,0
+Développeur,Environ une fois par semaine,Sur place (bureau du support),2,3,4,3,3,3,2,3,3,2,"Globalement correct, quelques délais de résolution à améliorer.",0
+Développeur,Environ une fois par mois,Portail GLPI,1,1,3,1,2,1,1,1,2,2,,0
+Chef de projet,Environ une fois par semaine,Téléphone / Teams,3,4,4,4,4,3,4,3,3,2,,0
+Développeur,Rarement,Portail GLPI,5,5,5,5,3,4,4,5,5,4,,1
+Développeur,Environ une fois par semaine,Portail GLPI,4,4,4,4,4,4,3,4,4,3,,1
+Chef de projet,Environ une fois par mois,E-mail,3,3,3,5,5,4,5,4,4,4,Interventions rapides et professionnelles.,1
+Développeur,Environ une fois par mois,Sur place (bureau du support),4,4,4,5,3,3,4,4,3,3,"Ça dépend des demandes : certaines sont traitées vite, d'autres plus lentement.",0
+Chef de projet,Environ une fois par mois,Portail GLPI,3,3,3,4,2,3,2,3,4,3,,1
+Développeur,Environ une fois par mois,Portail GLPI,2,3,3,4,4,4,3,4,4,3,,1
+Manager fonctionnel,Environ une fois par mois,E-mail,4,3,5,3,3,3,3,3,3,4,,0
+Manager fonctionnel,Plusieurs fois par semaine,E-mail,5,4,4,4,2,4,3,4,4,3,,1
+Chef de projet,Rarement,Portail GLPI,4,3,2,3,2,3,3,3,3,3,"Moyennement satisfait, les délais varient beaucoup.",0
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,3,3,3,3,3,4,3,2,3,2,,0
+Développeur,Environ une fois par mois,Téléphone / Teams,3,1,3,3,2,1,3,4,4,3,,1
+Développeur,Environ une fois par mois,Téléphone / Teams,2,3,3,1,1,1,2,3,2,2,,0
+Développeur,Plusieurs fois par semaine,Portail GLPI,5,5,4,5,5,5,4,5,5,4,"RAS, très satisfait du service.",1
+Développeur,Rarement,Portail GLPI,4,3,4,4,2,3,4,4,4,3,Bonne prise en charge des demandes urgentes.,1
+Développeur,Plusieurs fois par semaine,E-mail,2,3,4,3,3,2,4,3,3,2,,0
+Développeur,Environ une fois par mois,Téléphone / Teams,3,4,3,4,5,4,3,3,3,3,"Moyennement satisfait, les délais varient beaucoup.",0
+Développeur,Environ une fois par semaine,Téléphone / Teams,4,4,3,4,5,3,3,3,3,4,Améliorer la réservation et le contrôle des salles de réunion.,0
+Développeur,Plusieurs fois par semaine,E-mail,5,3,5,4,4,3,4,4,5,4,,1
+Développeur,Environ une fois par mois,E-mail,4,2,4,3,4,3,4,3,3,3,,0
+Développeur,Environ une fois par semaine,Portail GLPI,3,3,4,3,2,5,3,3,3,3,,0
+Développeur,Rarement,E-mail,4,3,5,5,4,3,4,5,4,4,"Équipe réactive et à l'écoute, merci pour votre aide.",1
+Développeur,Plusieurs fois par semaine,Portail GLPI,5,5,3,2,3,3,5,4,4,3,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,3,5,5,5,4,4,4,5,5,4,Bonne prise en charge des demandes urgentes.,1
+Développeur,Plusieurs fois par semaine,E-mail,4,2,3,2,2,2,3,4,4,4,Très bon accueil et réponses rapides sur le portail.,1
+Développeur,Environ une fois par mois,Portail GLPI,5,4,4,3,2,4,3,4,4,3,Interventions rapides et professionnelles.,1
+Développeur,Environ une fois par mois,Portail GLPI,4,4,3,1,2,2,4,3,3,3,"Ça dépend des demandes : certaines sont traitées vite, d'autres plus lentement.",0
+Développeur,Plusieurs fois par semaine,E-mail,5,4,4,4,1,3,4,5,5,4,,1
+Développeur,Environ une fois par mois,Portail GLPI,2,2,3,3,3,2,4,2,2,2,"Réseau instable, coupures fréquentes du VPN.",0
+Manager fonctionnel,Rarement,E-mail,4,4,4,4,3,3,5,4,4,4,"Support efficace dans l'ensemble, rien de particulier à signaler.",1
+Développeur,Environ une fois par mois,Téléphone / Teams,4,5,3,3,3,3,3,4,4,4,Interventions rapides et professionnelles.,1
+Manager fonctionnel,Rarement,Téléphone / Teams,3,4,5,3,4,3,4,4,3,3,,0
+Développeur,Rarement,E-mail,3,4,3,2,3,3,4,3,3,4,,0
+Développeur,Environ une fois par semaine,Portail GLPI,4,5,4,4,3,5,3,4,4,4,Interventions rapides et professionnelles.,1
+Développeur,Rarement,Portail GLPI,4,3,5,3,5,4,4,4,4,4,,1
+Développeur,Environ une fois par mois,Téléphone / Teams,4,3,3,3,4,3,3,3,3,3,,0
+Développeur,Environ une fois par mois,Téléphone / Teams,5,4,5,5,3,2,5,4,3,2,"Correct dans l'ensemble, peut mieux faire sur la communication.",0
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,3,1,1,2,1,1,2,2,1,1,Améliorer la réservation et le contrôle des salles de réunion.,0
+Développeur,Rarement,E-mail,4,4,3,4,5,2,3,3,3,4,"Globalement correct, quelques délais de résolution à améliorer.",0
+Manager fonctionnel,Environ une fois par mois,E-mail,4,5,5,5,5,5,4,4,4,3,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,1
+Développeur,Plusieurs fois par semaine,E-mail,5,3,4,5,3,4,4,4,4,4,Très bon accueil et réponses rapides sur le portail.,1
+Développeur,Rarement,Portail GLPI,5,4,5,4,3,3,5,4,4,3,,1
+Développeur,Environ une fois par mois,Téléphone / Teams,4,3,3,2,4,3,4,3,3,3,"Ça dépend des demandes : certaines sont traitées vite, d'autres plus lentement.",0
+Développeur,Environ une fois par mois,Portail GLPI,4,3,3,3,4,2,2,4,3,3,,0
+Manager fonctionnel,Environ une fois par semaine,E-mail,4,5,4,5,3,4,5,4,4,3,Interventions rapides et professionnelles.,1
+Développeur,Environ une fois par mois,Portail GLPI,4,3,5,3,4,4,4,4,5,3,,1
+Développeur,Plusieurs fois par semaine,Sur place (bureau du support),4,3,4,4,4,4,4,5,4,2,"Satisfait du support, continuez ainsi.",1
+Développeur,Environ une fois par semaine,Portail GLPI,5,3,5,3,2,4,3,4,4,3,,1
+Manager fonctionnel,Environ une fois par mois,E-mail,2,3,3,3,4,3,3,3,3,3,,0
+Chef de projet,Rarement,Portail GLPI,3,3,3,3,4,3,5,3,3,2,,0
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,5,5,5,4,5,5,4,4,4,4,Bonne prise en charge des demandes urgentes.,1
+Chef de projet,Rarement,E-mail,3,1,3,1,3,3,4,2,2,2,,0
+Développeur,Environ une fois par mois,Portail GLPI,5,3,4,3,4,3,5,4,5,4,"Support efficace dans l'ensemble, rien de particulier à signaler.",1
+Développeur,Environ une fois par mois,Téléphone / Teams,1,2,2,3,2,2,1,2,2,2,,0
+Développeur,Environ une fois par semaine,Portail GLPI,4,4,5,5,4,4,5,4,5,4,"RAS, très satisfait du service.",1
+Chef de projet,Plusieurs fois par semaine,Portail GLPI,2,4,1,3,3,2,2,3,2,2,"Manque de suivi sur les tickets, peu de mises à jour.",0
+Manager fonctionnel,Environ une fois par semaine,Portail GLPI,4,4,3,3,3,3,3,4,4,4,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,5,3,5,4,3,3,4,4,3,2,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,0
+Développeur,Environ une fois par semaine,Portail GLPI,4,3,3,4,3,3,3,4,4,4,"Support efficace dans l'ensemble, rien de particulier à signaler.",1
+Développeur,Environ une fois par mois,Téléphone / Teams,4,3,4,4,3,3,4,4,4,4,Interventions rapides et professionnelles.,1
+Manager fonctionnel,Environ une fois par mois,Sur place (bureau du support),4,4,5,5,4,4,5,5,5,4,,1
+Chef de projet,Environ une fois par mois,Téléphone / Teams,4,3,5,4,2,4,3,4,5,4,,1
+Chef de projet,Environ une fois par semaine,Portail GLPI,2,3,3,4,2,3,3,3,3,3,,0
+Développeur,Environ une fois par semaine,Portail GLPI,4,4,3,4,4,4,4,4,4,4,,1
+Développeur,Environ une fois par semaine,Portail GLPI,3,3,2,2,3,3,3,3,3,3,,0
+Développeur,Environ une fois par semaine,Portail GLPI,3,5,4,3,2,4,3,4,4,3,,1
+Développeur,Rarement,Sur place (bureau du support),3,4,5,3,2,4,4,4,4,4,"Problèmes résolus rapidement, bonne communication.",1
+Manager fonctionnel,Environ une fois par mois,Portail GLPI,3,3,4,5,4,2,4,4,4,4,,1
+Développeur,Environ une fois par mois,Portail GLPI,2,2,2,3,2,3,5,3,2,1,Renforcer la stabilité du Wi-Fi dans les open spaces.,0
+Chef de projet,Plusieurs fois par semaine,Téléphone / Teams,4,2,3,2,3,2,3,2,2,2,Mettre en place un suivi plus visible des tickets en cours.,0
+Développeur,Environ une fois par semaine,Portail GLPI,4,3,4,4,4,4,3,4,5,4,,1
+Développeur,Environ une fois par mois,E-mail,4,3,4,4,3,4,4,4,4,4,,1
+Développeur,Environ une fois par mois,E-mail,5,4,4,3,5,5,5,4,5,3,,1
+Chef de projet,Rarement,E-mail,4,3,5,4,3,4,4,4,5,3,,1
+Développeur,Environ une fois par mois,Portail GLPI,3,3,3,3,3,4,4,3,3,3,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,0
+Développeur,Environ une fois par mois,E-mail,3,4,3,1,2,3,2,2,2,2,,0
+Développeur,Environ une fois par mois,Portail GLPI,3,1,4,3,3,3,3,4,4,4,Prévoir un support plus disponible en début de matinée.,1
+Chef de projet,Environ une fois par semaine,E-mail,5,3,4,5,5,4,5,4,5,4,Améliorer la réservation et le contrôle des salles de réunion.,1
+Développeur,Environ une fois par semaine,Portail GLPI,3,2,4,3,2,4,4,4,4,4,"RAS, très satisfait du service.",1
+Développeur,Rarement,Téléphone / Teams,4,3,4,3,3,3,2,3,3,3,,0
+Développeur,Environ une fois par mois,Portail GLPI,2,1,3,1,2,2,3,2,2,2,,0
+Chef de projet,Rarement,Portail GLPI,4,4,4,2,3,4,5,3,3,4,"Service acceptable, mais le suivi des tickets pourrait être plus régulier.",0
+Chef de projet,Environ une fois par semaine,Portail GLPI,5,3,3,4,5,5,3,4,4,2,,1
+Chef de projet,Plusieurs fois par semaine,Téléphone / Teams,3,3,5,4,5,3,4,4,4,4,,1
+Développeur,Environ une fois par mois,E-mail,3,2,2,3,2,2,5,2,2,3,,0
+Développeur,Rarement,Portail GLPI,3,3,3,4,3,4,4,4,4,2,,1
+Développeur,Environ une fois par mois,Portail GLPI,2,4,5,2,3,5,4,3,4,3,,1
+Développeur,Rarement,Sur place (bureau du support),3,3,4,3,4,5,4,4,4,4,,1
+Développeur,Environ une fois par mois,E-mail,4,4,3,3,4,3,4,3,3,4,"Correct dans l'ensemble, peut mieux faire sur la communication.",0
+Développeur,Environ une fois par mois,Portail GLPI,4,5,4,5,5,4,4,3,3,4,,0
+Développeur,Rarement,Portail GLPI,4,3,5,5,3,5,4,4,4,4,"Service de qualité, les techniciens sont courtois et compétents.",1
+Développeur,Environ une fois par semaine,Portail GLPI,2,4,4,4,4,2,3,4,4,4,,1
+Développeur,Rarement,Sur place (bureau du support),5,4,5,4,4,4,5,4,4,3,Bonne prise en charge des demandes urgentes.,1
+Développeur,Environ une fois par semaine,Portail GLPI,4,2,3,3,3,4,3,3,3,2,,0
+Chef de projet,Environ une fois par mois,E-mail,4,3,4,5,4,4,5,4,4,4,Mettre en place un suivi plus visible des tickets en cours.,1
+Chef de projet,Plusieurs fois par semaine,E-mail,4,4,5,5,3,3,5,5,5,3,Très bon accueil et réponses rapides sur le portail.,1
+Développeur,Environ une fois par mois,Téléphone / Teams,5,4,4,3,4,3,4,4,3,2,,0
+Développeur,Environ une fois par mois,E-mail,4,4,4,3,4,2,3,4,3,3,,0
+Développeur,Environ une fois par semaine,Portail GLPI,4,4,3,5,4,4,5,4,4,4,Mettre en place un suivi plus visible des tickets en cours.,1
+Chef de projet,Environ une fois par semaine,Portail GLPI,5,4,4,4,4,2,3,4,4,4,Prévoir un support plus disponible en début de matinée.,1
+Développeur,Environ une fois par mois,Portail GLPI,2,2,4,3,3,3,4,3,3,3,"Ça dépend des demandes : certaines sont traitées vite, d'autres plus lentement.",0
+Développeur,Environ une fois par semaine,Portail GLPI,5,4,5,3,3,4,4,4,3,2,"Moyennement satisfait, les délais varient beaucoup.",0
+Développeur,Rarement,E-mail,5,2,4,2,3,4,3,3,3,4,,0
+Développeur,Environ une fois par mois,Portail GLPI,3,4,4,4,3,3,3,4,4,4,,1
+Développeur,Environ une fois par semaine,E-mail,3,5,4,4,5,4,3,4,4,4,,1
+Chef de projet,Environ une fois par mois,Téléphone / Teams,3,3,3,2,2,2,2,3,3,3,"Service acceptable, mais le suivi des tickets pourrait être plus régulier.",0
+Développeur,Rarement,E-mail,3,3,2,2,3,3,2,3,2,4,Les salles de réunion manquent souvent d'équipement fonctionnel.,0
+Manager fonctionnel,Environ une fois par mois,Portail GLPI,4,3,3,3,3,2,3,3,3,3,,0
+Chef de projet,Rarement,Portail GLPI,4,5,4,4,4,5,4,4,4,4,,1
+Développeur,Rarement,Portail GLPI,3,4,3,5,4,4,4,4,4,3,"Service de qualité, les techniciens sont courtois et compétents.",1
+Développeur,Environ une fois par mois,E-mail,3,3,4,2,3,2,2,3,3,3,,0
+Développeur,Environ une fois par mois,Portail GLPI,4,4,4,4,4,2,3,4,3,3,"Service acceptable, mais le suivi des tickets pourrait être plus régulier.",0
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,4,5,4,3,5,4,4,4,4,3,Bonne prise en charge des demandes urgentes.,1
+Manager fonctionnel,Rarement,E-mail,5,4,5,5,5,4,4,4,5,4,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,2,4,4,4,4,4,4,4,3,,1
+Développeur,Environ une fois par mois,Portail GLPI,4,4,4,4,3,5,5,4,4,4,,1
+Développeur,Environ une fois par mois,Téléphone / Teams,4,2,4,3,3,3,4,3,2,2,Temps de prise en charge trop long pour les demandes urgentes.,0
+Développeur,Environ une fois par mois,Portail GLPI,4,1,3,2,5,1,4,3,3,4,"Ça dépend des demandes : certaines sont traitées vite, d'autres plus lentement.",0
+Chef de projet,Rarement,Portail GLPI,4,2,3,4,4,4,4,3,3,2,,0
+Développeur,Plusieurs fois par semaine,E-mail,4,4,3,3,3,3,3,4,4,4,"Support efficace dans l'ensemble, rien de particulier à signaler.",1
+Développeur,Environ une fois par semaine,Téléphone / Teams,5,4,4,5,5,3,4,4,4,3,"Problèmes résolus rapidement, bonne communication.",1
+Développeur,Environ une fois par mois,Portail GLPI,3,4,4,3,4,4,4,3,3,2,"Service acceptable, mais le suivi des tickets pourrait être plus régulier.",0
+Développeur,Environ une fois par mois,E-mail,3,2,2,2,2,1,2,2,2,2,"Matériel vieillissant, les remplacements prennent trop de temps.",0
+Développeur,Environ une fois par semaine,Portail GLPI,3,3,2,2,1,3,3,3,3,1,"Pas de problème majeur, mais peu de retours après la clôture des tickets.",0
+Développeur,Environ une fois par mois,Portail GLPI,3,3,3,3,4,2,2,3,2,2,,0
+Développeur,Environ une fois par mois,Portail GLPI,3,5,4,3,3,4,3,3,3,3,Mettre en place un suivi plus visible des tickets en cours.,0
+Manager fonctionnel,Rarement,Portail GLPI,3,4,5,3,5,4,3,3,4,4,,1
+Développeur,Environ une fois par semaine,E-mail,4,5,4,5,4,2,2,3,4,3,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,4,3,3,3,3,3,5,4,4,3,Suggestion : envoyer des notifications automatiques à chaque changement de statut.,1
+Développeur,Environ une fois par mois,Portail GLPI,3,4,3,4,3,3,3,3,3,1,,0
+Développeur,Environ une fois par mois,Téléphone / Teams,3,3,4,3,4,3,3,2,3,2,"Moyennement satisfait, les délais varient beaucoup.",0
+Chef de projet,Plusieurs fois par semaine,Portail GLPI,5,4,4,4,3,5,5,4,4,3,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,3,4,4,3,3,3,3,3,4,,0
+Développeur,Environ une fois par semaine,Portail GLPI,4,3,2,3,3,3,2,3,3,3,"Service acceptable, mais le suivi des tickets pourrait être plus régulier.",0
+Développeur,Environ une fois par mois,Portail GLPI,2,1,1,3,3,3,3,1,2,2,,0
+Développeur,Environ une fois par mois,Téléphone / Teams,4,4,4,5,4,4,4,5,5,4,,1
+Développeur,Environ une fois par mois,Téléphone / Teams,5,2,5,4,4,4,4,5,5,4,,1
+Chef de projet,Environ une fois par mois,Sur place (bureau du support),2,3,4,3,2,3,3,3,3,4,,0
+Développeur,Plusieurs fois par semaine,E-mail,5,3,3,2,3,3,5,3,3,1,"Ça dépend des demandes : certaines sont traitées vite, d'autres plus lentement.",0
+Chef de projet,Plusieurs fois par semaine,Portail GLPI,5,3,4,3,2,3,4,4,4,4,Bonne prise en charge des demandes urgentes.,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,4,4,4,4,3,4,3,4,4,3,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,4,1,3,2,1,2,3,3,3,3,,0
+Développeur,Environ une fois par semaine,Téléphone / Teams,4,3,3,3,4,2,1,3,3,3,,0
+Développeur,Environ une fois par semaine,Téléphone / Teams,3,3,3,3,1,4,5,3,3,2,"Moyennement satisfait, les délais varient beaucoup.",0
+Développeur,Environ une fois par semaine,Portail GLPI,4,3,4,2,3,3,3,3,3,3,,0
+Développeur,Environ une fois par semaine,Portail GLPI,3,3,4,3,3,3,3,4,4,4,Prévoir un support plus disponible en début de matinée.,1
+Développeur,Environ une fois par mois,Portail GLPI,2,4,3,4,3,1,3,2,2,3,Les salles de réunion manquent souvent d'équipement fonctionnel.,0
+Développeur,Rarement,Sur place (bureau du support),5,5,3,3,4,5,4,3,3,3,"Service acceptable, mais le suivi des tickets pourrait être plus régulier.",0
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,3,3,3,3,4,4,4,3,4,3,Améliorer la réservation et le contrôle des salles de réunion.,1
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,3,2,3,4,3,2,4,3,3,2,"Correct dans l'ensemble, peut mieux faire sur la communication.",0
+Développeur,Environ une fois par mois,Portail GLPI,3,5,4,4,3,3,5,4,4,3,,1
+Développeur,Environ une fois par semaine,Portail GLPI,3,2,4,2,2,4,5,3,3,3,"Service acceptable, mais le suivi des tickets pourrait être plus régulier.",0
+Chef de projet,Rarement,E-mail,4,2,3,4,3,2,4,3,2,1,,0
+Développeur,Plusieurs fois par semaine,Sur place (bureau du support),4,4,4,4,4,4,4,4,4,4,Les explications sont claires et le suivi est correct.,1
+Chef de projet,Environ une fois par semaine,Portail GLPI,4,4,3,4,3,3,4,3,3,3,Satisfaisant sans plus.,0
+Développeur,Environ une fois par semaine,Téléphone / Teams,3,3,4,3,4,3,4,4,4,4,,1
+Chef de projet,Rarement,Téléphone / Teams,4,4,4,5,4,3,4,4,5,4,Améliorer la réservation et le contrôle des salles de réunion.,1
+Manager fonctionnel,Rarement,E-mail,3,3,4,3,4,5,4,4,4,3,,1
+Chef de projet,Environ une fois par mois,Portail GLPI,5,2,3,2,4,3,2,3,3,3,,0
+Développeur,Plusieurs fois par semaine,E-mail,3,3,4,4,3,5,4,3,3,4,Prévoir un support plus disponible en début de matinée.,0
+Développeur,Environ une fois par mois,Portail GLPI,1,2,1,2,2,1,2,1,1,2,"Communication insuffisante, on ne sait pas où en est la demande.",0
+Développeur,Rarement,Portail GLPI,3,4,4,3,3,4,5,5,4,4,Très bon accueil et réponses rapides sur le portail.,1
+Manager fonctionnel,Environ une fois par semaine,E-mail,5,3,4,5,5,4,5,5,4,3,,1
+Manager fonctionnel,Environ une fois par semaine,E-mail,3,3,3,5,4,4,4,4,4,4,Très bon accueil et réponses rapides sur le portail.,1
+Développeur,Environ une fois par semaine,Portail GLPI,3,2,2,3,2,3,3,3,3,4,,0
+Développeur,Environ une fois par semaine,E-mail,2,2,2,2,3,2,2,2,2,2,,0
+Développeur,Environ une fois par mois,Portail GLPI,4,3,3,3,3,3,4,3,4,4,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,1
+Développeur,Rarement,E-mail,4,4,3,3,3,4,4,3,3,2,"Pas de problème majeur, mais peu de retours après la clôture des tickets.",0
+Chef de projet,Rarement,E-mail,3,4,4,3,5,4,4,3,3,3,,0
+Chef de projet,Environ une fois par semaine,Portail GLPI,4,3,5,4,4,4,4,3,4,4,,1
+Développeur,Environ une fois par mois,E-mail,4,4,5,4,4,4,3,4,4,3,Merci à l'équipe pour sa disponibilité.,1
+Manager fonctionnel,Plusieurs fois par semaine,Portail GLPI,3,4,4,4,3,4,4,4,4,3,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,3,4,3,3,3,3,3,3,2,"Globalement correct, quelques délais de résolution à améliorer.",0
+Développeur,Environ une fois par semaine,Téléphone / Teams,5,4,3,4,5,5,4,5,4,3,"Équipe réactive et à l'écoute, merci pour votre aide.",1
+Développeur,Environ une fois par semaine,E-mail,4,4,5,3,5,5,5,4,4,2,,1
+Développeur,Environ une fois par mois,Téléphone / Teams,1,2,4,2,2,2,1,2,2,2,Temps de prise en charge trop long pour les demandes urgentes.,0
+Développeur,Environ une fois par semaine,Portail GLPI,5,4,4,4,2,4,4,4,4,4,,1
+Développeur,Environ une fois par mois,Portail GLPI,2,2,3,2,3,1,3,2,2,2,"Manque de suivi sur les tickets, peu de mises à jour.",0
+Chef de projet,Environ une fois par mois,Portail GLPI,4,2,3,3,4,3,3,3,3,4,Satisfaisant sans plus.,0
+Développeur,Environ une fois par semaine,Portail GLPI,3,3,3,1,4,2,3,3,3,3,Renforcer la stabilité du Wi-Fi dans les open spaces.,0
+Développeur,Environ une fois par semaine,Portail GLPI,4,3,3,3,2,3,3,3,3,4,,0
+Chef de projet,Rarement,Portail GLPI,3,2,2,3,2,2,3,3,3,3,,0
+Chef de projet,Environ une fois par mois,Portail GLPI,3,2,3,3,1,3,2,3,3,1,,0
+Développeur,Environ une fois par mois,Portail GLPI,5,3,4,4,3,4,5,4,4,3,,1
+Développeur,Environ une fois par mois,Portail GLPI,3,3,3,4,3,4,3,4,5,4,,1
+Développeur,Environ une fois par mois,Portail GLPI,4,3,4,4,4,4,5,4,4,4,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,4,3,4,3,3,4,4,4,5,4,Interventions rapides et professionnelles.,1
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,4,4,5,4,4,3,3,5,5,4,,1
+Manager fonctionnel,Rarement,Téléphone / Teams,5,4,5,5,4,4,5,5,5,4,Les explications sont claires et le suivi est correct.,1
+Développeur,Environ une fois par mois,Portail GLPI,4,3,4,4,3,3,4,4,5,4,,1
+Développeur,Rarement,Portail GLPI,3,2,4,5,3,4,3,3,2,4,"Délais de résolution trop longs, il faut relancer plusieurs fois.",0
+Développeur,Environ une fois par mois,Portail GLPI,2,4,3,3,3,4,2,2,3,3,"Service acceptable, mais le suivi des tickets pourrait être plus régulier.",0
+Développeur,Rarement,Portail GLPI,4,4,5,5,3,4,4,5,5,4,"RAS, très satisfait du service.",1
+Chef de projet,Rarement,E-mail,2,3,4,2,2,3,3,3,3,3,"Ça dépend des demandes : certaines sont traitées vite, d'autres plus lentement.",0
+Développeur,Environ une fois par mois,Portail GLPI,4,4,5,4,3,4,5,3,4,4,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,1
+Chef de projet,Environ une fois par semaine,E-mail,2,4,5,5,3,3,5,4,4,3,"Problèmes résolus rapidement, bonne communication.",1
+Développeur,Environ une fois par mois,E-mail,4,3,4,3,3,3,2,3,2,1,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,0
+Développeur,Environ une fois par semaine,Portail GLPI,5,5,5,2,2,4,5,4,4,4,,1
+Développeur,Environ une fois par semaine,E-mail,5,3,4,4,4,3,3,4,3,2,,0
+Développeur,Environ une fois par semaine,Téléphone / Teams,4,5,4,5,3,4,4,4,5,4,,1
+Développeur,Environ une fois par mois,Portail GLPI,4,1,3,3,2,2,4,3,3,4,,0
+Chef de projet,Rarement,Portail GLPI,3,5,4,4,4,4,5,4,5,4,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,4,5,4,5,2,5,4,4,4,Les explications sont claires et le suivi est correct.,1
+Chef de projet,Environ une fois par semaine,Portail GLPI,5,4,5,4,3,3,4,5,5,4,Suggestion : envoyer des notifications automatiques à chaque changement de statut.,1
+Développeur,Environ une fois par semaine,Portail GLPI,5,4,4,2,5,4,4,4,4,3,,1
+Développeur,Environ une fois par semaine,Portail GLPI,3,3,3,5,2,4,3,4,4,3,,1
+Chef de projet,Environ une fois par mois,Portail GLPI,3,4,5,4,3,4,4,4,4,3,Prévoir un support plus disponible en début de matinée.,1
+Développeur,Environ une fois par semaine,E-mail,3,4,4,3,2,1,3,3,3,3,"Ça dépend des demandes : certaines sont traitées vite, d'autres plus lentement.",0
+Développeur,Environ une fois par semaine,Portail GLPI,2,2,3,2,2,1,1,2,2,1,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,0
+Développeur,Environ une fois par semaine,E-mail,3,2,3,3,3,2,4,3,2,2,"Délais de résolution trop longs, il faut relancer plusieurs fois.",0
+Chef de projet,Environ une fois par semaine,Portail GLPI,5,5,5,4,5,3,5,4,4,2,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,1
+Développeur,Environ une fois par mois,Portail GLPI,5,5,5,5,5,4,5,5,4,3,,1
+Chef de projet,Rarement,E-mail,3,4,4,4,4,4,3,4,4,4,,1
+Développeur,Environ une fois par mois,Portail GLPI,5,4,4,3,4,4,3,3,3,4,,0
+Développeur,Environ une fois par semaine,Portail GLPI,4,5,5,3,4,2,4,4,2,4,Difficile de joindre le support par téléphone.,0
+Développeur,Environ une fois par mois,E-mail,3,2,4,3,2,1,2,2,2,3,Difficile de joindre le support par téléphone.,0
+Développeur,Environ une fois par semaine,E-mail,4,4,3,4,4,3,2,4,3,2,"Ça dépend des demandes : certaines sont traitées vite, d'autres plus lentement.",0
+Chef de projet,Environ une fois par mois,Portail GLPI,3,3,5,4,4,4,3,4,4,4,"Support efficace dans l'ensemble, rien de particulier à signaler.",1
+Développeur,Environ une fois par mois,Portail GLPI,5,4,5,3,4,5,4,4,3,3,"Service acceptable, mais le suivi des tickets pourrait être plus régulier.",0
+Développeur,Environ une fois par semaine,Téléphone / Teams,2,3,4,2,2,4,3,3,3,3,"Ça dépend des demandes : certaines sont traitées vite, d'autres plus lentement.",0
+Chef de projet,Environ une fois par mois,Téléphone / Teams,2,4,4,4,3,4,5,4,4,3,,1
+Manager fonctionnel,Rarement,E-mail,4,3,4,4,3,4,3,3,4,3,Interventions rapides et professionnelles.,1
+Manager fonctionnel,Plusieurs fois par semaine,Téléphone / Teams,4,4,4,3,5,4,4,4,3,3,Renforcer la stabilité du Wi-Fi dans les open spaces.,0
+Développeur,Rarement,Portail GLPI,5,5,4,5,4,4,5,5,4,3,,1
+Manager fonctionnel,Rarement,Téléphone / Teams,4,2,4,4,2,3,2,4,4,4,Merci à l'équipe pour sa disponibilité.,1
+Développeur,Environ une fois par mois,E-mail,4,4,4,5,4,3,4,4,3,1,,0
+Chef de projet,Environ une fois par mois,Portail GLPI,4,4,4,4,5,2,5,5,3,3,"Correct dans l'ensemble, peut mieux faire sur la communication.",0
+Développeur,Environ une fois par mois,E-mail,4,3,3,3,4,2,3,3,3,2,Suggestion : envoyer des notifications automatiques à chaque changement de statut.,0
+Développeur,Plusieurs fois par semaine,E-mail,4,2,4,4,2,2,3,4,4,2,"Support efficace dans l'ensemble, rien de particulier à signaler.",1
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,4,4,4,4,4,4,2,3,4,3,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,4,3,3,1,3,3,4,4,4,3,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,3,3,5,2,3,4,3,3,3,2,Satisfaisant sans plus.,0
+Développeur,Plusieurs fois par semaine,E-mail,3,3,3,4,3,4,4,3,3,4,,0
+Chef de projet,Environ une fois par semaine,E-mail,5,4,4,5,4,4,3,4,4,3,,1
+Chef de projet,Environ une fois par semaine,Portail GLPI,3,4,2,3,3,2,3,3,3,2,,0
+Développeur,Environ une fois par semaine,Portail GLPI,4,4,4,4,4,4,3,5,4,4,Renforcer la stabilité du Wi-Fi dans les open spaces.,1
+Développeur,Environ une fois par semaine,Portail GLPI,4,3,5,4,4,4,3,3,3,3,,0
+Développeur,Environ une fois par semaine,Portail GLPI,5,4,5,4,5,4,4,4,4,4,,1
+Chef de projet,Rarement,Portail GLPI,5,5,4,3,4,5,4,5,5,3,,1
+Développeur,Environ une fois par semaine,E-mail,4,4,3,3,4,3,3,4,4,3,,1
+Développeur,Environ une fois par mois,Portail GLPI,4,2,4,4,3,3,3,3,4,4,,1
+Développeur,Environ une fois par mois,Portail GLPI,4,4,3,5,4,5,4,3,4,3,Interventions rapides et professionnelles.,1
+Développeur,Environ une fois par mois,Portail GLPI,3,5,5,2,4,2,4,4,3,4,,0
+Développeur,Environ une fois par mois,E-mail,4,3,3,4,2,4,3,5,4,4,,1
+Manager fonctionnel,Rarement,Téléphone / Teams,1,3,3,2,2,3,4,2,2,3,"Réseau instable, coupures fréquentes du VPN.",0
+Chef de projet,Environ une fois par mois,Téléphone / Teams,5,4,5,5,3,3,4,4,4,2,"Équipe réactive et à l'écoute, merci pour votre aide.",1
+Développeur,Environ une fois par semaine,Portail GLPI,3,3,4,4,4,4,4,4,4,4,,1
+Développeur,Rarement,Portail GLPI,4,2,2,3,3,3,3,3,3,3,,0
+Développeur,Environ une fois par semaine,Portail GLPI,2,5,4,4,3,4,4,3,3,4,,0
+Développeur,Environ une fois par semaine,Téléphone / Teams,5,4,4,5,5,5,5,4,4,4,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,3,4,3,3,4,3,5,4,4,3,,1
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,3,2,2,3,2,2,3,2,2,3,,0
+Développeur,Environ une fois par mois,E-mail,4,3,5,3,4,3,4,4,5,4,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,1
+Chef de projet,Environ une fois par mois,Portail GLPI,3,3,4,3,2,2,2,4,3,3,"Pas de problème majeur, mais peu de retours après la clôture des tickets.",0
+Développeur,Environ une fois par mois,Portail GLPI,4,3,4,3,4,3,3,3,2,2,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,0
+Développeur,Environ une fois par semaine,E-mail,2,3,3,1,1,1,4,2,2,3,,0
+Chef de projet,Environ une fois par semaine,Portail GLPI,5,4,5,4,4,3,3,4,4,4,,1
+Développeur,Environ une fois par mois,E-mail,4,2,4,5,4,3,4,3,3,3,,0
+Développeur,Environ une fois par mois,Téléphone / Teams,2,3,3,3,4,3,3,2,2,2,"Manque de suivi sur les tickets, peu de mises à jour.",0
+Manager fonctionnel,Rarement,E-mail,5,3,4,4,3,2,4,3,3,3,"Correct dans l'ensemble, peut mieux faire sur la communication.",0
+Développeur,Environ une fois par semaine,Portail GLPI,4,4,3,4,3,3,4,4,4,4,"Satisfait du support, continuez ainsi.",1
+Développeur,Environ une fois par semaine,Portail GLPI,4,3,4,3,3,5,4,3,4,3,,1
+Développeur,Environ une fois par semaine,E-mail,4,3,5,4,5,4,2,4,4,4,Merci à l'équipe pour sa disponibilité.,1
+Développeur,Environ une fois par mois,Téléphone / Teams,4,3,4,3,3,3,4,4,4,4,,1
+Chef de projet,Rarement,Téléphone / Teams,3,3,3,4,3,4,5,3,3,3,"Ça dépend des demandes : certaines sont traitées vite, d'autres plus lentement.",0
+Développeur,Environ une fois par mois,Portail GLPI,5,3,4,3,2,3,3,3,3,4,,0
+Développeur,Environ une fois par mois,Téléphone / Teams,5,5,5,4,5,5,5,5,5,3,"Support efficace dans l'ensemble, rien de particulier à signaler.",1
+Développeur,Environ une fois par mois,Portail GLPI,4,3,3,3,3,3,4,3,3,3,,0
+Développeur,Plusieurs fois par semaine,E-mail,3,4,4,5,3,4,4,3,4,4,"Satisfait du support, continuez ainsi.",1
+Développeur,Environ une fois par semaine,Sur place (bureau du support),5,2,5,3,3,3,5,3,3,4,,0
+Développeur,Environ une fois par mois,Téléphone / Teams,2,2,4,3,2,3,4,2,3,3,Renforcer la stabilité du Wi-Fi dans les open spaces.,0
+Développeur,Environ une fois par semaine,E-mail,4,3,5,4,3,4,5,5,5,1,,1
+Développeur,Environ une fois par semaine,Portail GLPI,5,3,5,5,5,4,4,4,3,3,,0
+Développeur,Environ une fois par mois,Portail GLPI,5,5,5,5,5,5,5,5,5,4,,1
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,4,3,3,3,4,4,4,3,4,3,Le portail GLPI est simple à utiliser.,1
+Développeur,Environ une fois par semaine,E-mail,3,4,4,4,4,4,3,4,4,4,Très bon accueil et réponses rapides sur le portail.,1
+Chef de projet,Rarement,Portail GLPI,5,4,5,4,4,3,4,5,5,3,,1
+Chef de projet,Environ une fois par mois,Portail GLPI,5,3,5,5,4,3,3,5,5,4,Très bon accueil et réponses rapides sur le portail.,1
+Développeur,Environ une fois par mois,Portail GLPI,2,4,4,3,3,4,3,4,4,3,Interventions rapides et professionnelles.,1
+Chef de projet,Environ une fois par mois,Portail GLPI,3,3,3,1,2,3,4,3,3,2,"Globalement correct, quelques délais de résolution à améliorer.",0
+Manager fonctionnel,Environ une fois par mois,Téléphone / Teams,5,4,5,5,4,4,4,4,5,4,"Service de qualité, les techniciens sont courtois et compétents.",1
+Développeur,Environ une fois par semaine,Portail GLPI,3,5,4,5,3,3,3,5,4,4,Améliorer la réservation et le contrôle des salles de réunion.,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,4,5,5,5,2,4,4,5,4,3,,1
+Chef de projet,Environ une fois par mois,E-mail,4,4,5,5,5,3,4,4,4,3,Les explications sont claires et le suivi est correct.,1
+Développeur,Environ une fois par mois,Sur place (bureau du support),4,4,4,4,3,3,4,4,4,4,,1
+Développeur,Plusieurs fois par semaine,E-mail,3,3,3,5,2,4,3,3,3,3,,0
+Développeur,Environ une fois par mois,Portail GLPI,5,4,5,5,4,4,5,5,4,3,"Problèmes résolus rapidement, bonne communication.",1
+Développeur,Environ une fois par mois,Portail GLPI,3,2,2,1,1,3,3,2,2,3,,0
+Développeur,Environ une fois par mois,Sur place (bureau du support),5,5,5,5,4,3,5,4,4,3,Le portail GLPI est simple à utiliser.,1
+Développeur,Environ une fois par mois,Téléphone / Teams,4,4,5,4,2,4,4,4,4,3,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,4,4,4,3,3,3,3,4,4,3,,1
+Développeur,Rarement,Portail GLPI,5,4,5,5,5,5,5,5,5,4,,1
+Développeur,Environ une fois par mois,Portail GLPI,5,4,5,3,4,4,3,3,3,3,,0
+Développeur,Environ une fois par semaine,Portail GLPI,3,2,4,5,3,3,3,4,3,2,Suggestion : envoyer des notifications automatiques à chaque changement de statut.,0
+Chef de projet,Rarement,Portail GLPI,4,3,3,3,4,5,5,4,4,4,,1
+Développeur,Environ une fois par semaine,E-mail,5,4,5,5,5,5,4,5,5,3,"Problèmes résolus rapidement, bonne communication.",1
+Chef de projet,Rarement,Téléphone / Teams,2,4,4,4,4,5,3,3,3,1,,0
+Développeur,Rarement,E-mail,3,5,5,5,3,3,4,4,5,4,Interventions rapides et professionnelles.,1
+Développeur,Plusieurs fois par semaine,E-mail,5,5,3,4,3,3,4,4,3,3,"Le support fait le travail, des améliorations restent possibles.",0
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,4,2,4,3,3,5,4,4,4,,1
+Développeur,Environ une fois par semaine,Portail GLPI,2,2,2,2,2,2,3,2,2,3,Difficile de joindre le support par téléphone.,0
+Développeur,Environ une fois par mois,Téléphone / Teams,3,3,4,3,4,3,3,4,3,3,,0
+Chef de projet,Rarement,Portail GLPI,4,2,1,2,2,2,1,2,1,1,,0
+Chef de projet,Plusieurs fois par semaine,Portail GLPI,3,3,5,4,5,5,5,4,5,4,,1
+Développeur,Rarement,Portail GLPI,4,4,4,3,3,3,4,4,4,3,,1
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,3,4,3,4,3,3,4,3,4,2,,1
+Manager fonctionnel,Environ une fois par semaine,Téléphone / Teams,3,3,4,3,4,3,3,3,2,1,Améliorer la réservation et le contrôle des salles de réunion.,0
+Développeur,Environ une fois par mois,Portail GLPI,3,4,5,3,4,4,4,3,3,3,"Ça dépend des demandes : certaines sont traitées vite, d'autres plus lentement.",0
+Développeur,Environ une fois par semaine,Portail GLPI,4,1,3,2,1,1,3,2,3,2,Mettre en place un suivi plus visible des tickets en cours.,0
+Manager fonctionnel,Rarement,Portail GLPI,3,2,3,4,2,3,3,3,3,3,Prévoir un support plus disponible en début de matinée.,0
+Développeur,Environ une fois par mois,Portail GLPI,4,3,4,4,3,3,5,3,3,3,,0
+Développeur,Rarement,Portail GLPI,2,2,3,4,3,3,3,3,4,2,Prévoir un support plus disponible en début de matinée.,1
+Développeur,Environ une fois par mois,Portail GLPI,5,3,3,2,4,2,2,4,4,3,,1
+Développeur,Environ une fois par mois,E-mail,2,3,3,3,2,3,3,3,3,3,"Le support fait le travail, des améliorations restent possibles.",0
+Manager fonctionnel,Environ une fois par mois,E-mail,5,5,4,5,4,5,5,5,5,4,Les explications sont claires et le suivi est correct.,1
+Développeur,Environ une fois par semaine,Portail GLPI,5,4,4,4,5,4,5,4,4,3,"Satisfait du support, continuez ainsi.",1
+Chef de projet,Environ une fois par semaine,Portail GLPI,4,3,5,5,4,5,4,4,5,4,,1
+Développeur,Environ une fois par semaine,Portail GLPI,5,5,4,5,4,5,3,4,4,4,,1
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,2,3,3,5,2,2,4,3,3,3,"Service acceptable, mais le suivi des tickets pourrait être plus régulier.",0
+Développeur,Environ une fois par mois,Téléphone / Teams,4,3,2,3,4,4,3,3,3,3,"Correct dans l'ensemble, peut mieux faire sur la communication.",0
+Développeur,Environ une fois par semaine,Portail GLPI,5,3,4,5,4,3,3,5,4,4,,1
+Manager fonctionnel,Environ une fois par mois,Sur place (bureau du support),4,5,3,2,3,5,3,4,4,4,,1
+Chef de projet,Environ une fois par mois,E-mail,4,4,4,4,4,4,3,4,4,3,,1
+Développeur,Rarement,E-mail,3,3,5,3,2,4,4,4,4,3,,1
+Développeur,Environ une fois par semaine,Portail GLPI,4,3,2,5,3,4,4,3,3,4,"Le support fait le travail, des améliorations restent possibles.",0
+Développeur,Environ une fois par semaine,Portail GLPI,2,2,3,3,3,2,2,2,2,1,Temps de prise en charge trop long pour les demandes urgentes.,0
+Développeur,Environ une fois par mois,Téléphone / Teams,4,4,4,4,4,3,3,3,3,2,,0
+Développeur,Rarement,E-mail,3,4,4,3,4,3,4,4,4,3,,1
+Manager fonctionnel,Environ une fois par mois,E-mail,3,4,4,3,3,2,4,3,3,2,,0
+Développeur,Environ une fois par semaine,Portail GLPI,5,4,4,4,5,4,5,4,4,3,,1
+Développeur,Environ une fois par mois,E-mail,4,3,4,3,3,4,4,3,3,1,"Correct dans l'ensemble, peut mieux faire sur la communication.",0
+Développeur,Environ une fois par mois,Portail GLPI,2,3,1,4,4,4,4,2,2,1,"Matériel vieillissant, les remplacements prennent trop de temps.",0
+Développeur,Rarement,Portail GLPI,4,2,5,4,4,3,4,4,4,3,Le portail GLPI est simple à utiliser.,1
+Chef de projet,Environ une fois par mois,Portail GLPI,3,3,4,3,3,3,4,4,4,3,,1
+Développeur,Environ une fois par mois,Portail GLPI,4,4,4,4,4,4,5,4,5,3,,1
+Développeur,Rarement,Sur place (bureau du support),4,3,4,2,2,4,3,4,3,3,,0
+Développeur,Environ une fois par mois,Portail GLPI,4,3,5,4,4,5,4,5,4,3,Interventions rapides et professionnelles.,1
+Développeur,Environ une fois par semaine,Portail GLPI,5,3,4,3,2,3,4,4,3,4,,0
+Développeur,Plusieurs fois par semaine,E-mail,3,3,3,3,3,4,2,3,3,4,,0
+Développeur,Environ une fois par mois,Portail GLPI,3,3,3,3,3,3,3,4,3,4,"Globalement correct, quelques délais de résolution à améliorer.",0
+Développeur,Environ une fois par mois,Téléphone / Teams,4,4,4,4,4,4,3,4,4,4,,1
+Développeur,Plusieurs fois par semaine,E-mail,3,3,3,2,2,2,3,2,2,3,"Manque de suivi sur les tickets, peu de mises à jour.",0
+Développeur,Rarement,Portail GLPI,2,2,3,1,3,2,2,2,2,2,,0
+Développeur,Environ une fois par mois,Portail GLPI,3,3,2,2,2,2,4,3,2,1,"Réseau instable, coupures fréquentes du VPN.",0
+Développeur,Environ une fois par semaine,Téléphone / Teams,3,3,3,3,4,2,3,3,3,3,,0
+Chef de projet,Environ une fois par mois,Portail GLPI,2,5,3,4,3,4,3,4,4,3,"Service de qualité, les techniciens sont courtois et compétents.",1
+Développeur,Rarement,Portail GLPI,3,3,3,3,2,2,2,3,2,2,,0
+Développeur,Environ une fois par mois,Portail GLPI,5,4,5,4,4,4,4,5,4,4,,1
+Développeur,Environ une fois par semaine,E-mail,4,4,5,5,4,4,4,5,5,4,Le portail GLPI est simple à utiliser.,1
+Chef de projet,Environ une fois par mois,E-mail,3,5,5,2,4,4,5,4,4,4,Très bon accueil et réponses rapides sur le portail.,1
+Chef de projet,Environ une fois par mois,Téléphone / Teams,3,4,5,4,3,4,4,3,3,4,,0
+Développeur,Environ une fois par mois,Portail GLPI,3,2,3,4,3,4,3,2,2,4,"Délais de résolution trop longs, il faut relancer plusieurs fois.",0
+Développeur,Environ une fois par mois,Portail GLPI,4,4,5,5,5,4,5,4,4,3,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,4,4,2,2,4,4,3,3,2,"Moyennement satisfait, les délais varient beaucoup.",0
+Développeur,Environ une fois par mois,Sur place (bureau du support),4,4,4,3,3,4,3,4,4,1,,1
+Développeur,Rarement,Téléphone / Teams,5,5,4,4,4,4,5,4,4,4,Les explications sont claires et le suivi est correct.,1
+Développeur,Rarement,Sur place (bureau du support),4,5,5,4,5,3,5,4,4,3,Très bon accueil et réponses rapides sur le portail.,1
+Développeur,Rarement,E-mail,3,2,3,3,3,3,3,3,3,4,,0
+Développeur,Plusieurs fois par semaine,Portail GLPI,5,3,3,4,4,4,3,5,4,4,,1
+Manager fonctionnel,Rarement,E-mail,5,3,3,3,4,2,3,4,4,4,Bonne prise en charge des demandes urgentes.,1
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,4,3,5,4,4,4,4,4,4,4,,1
+Développeur,Rarement,Portail GLPI,2,3,3,3,4,1,3,3,2,2,"Délais de résolution trop longs, il faut relancer plusieurs fois.",0
+Développeur,Environ une fois par mois,E-mail,2,3,4,3,1,3,2,4,4,2,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,5,5,3,4,2,2,3,5,5,4,"Satisfait du support, continuez ainsi.",1
+Développeur,Rarement,E-mail,4,5,4,5,3,2,3,4,3,3,,0
+Développeur,Environ une fois par mois,Portail GLPI,4,3,4,4,4,2,3,4,3,3,,0
+Développeur,Rarement,Téléphone / Teams,2,3,4,2,2,1,3,3,3,3,Prévoir un support plus disponible en début de matinée.,0
+Développeur,Environ une fois par mois,Portail GLPI,4,5,3,3,5,2,4,3,3,3,"Pas de problème majeur, mais peu de retours après la clôture des tickets.",0
+Développeur,Rarement,Téléphone / Teams,5,3,4,4,3,5,4,4,4,3,,1
+Chef de projet,Environ une fois par mois,Portail GLPI,5,3,4,5,4,2,5,4,4,4,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,4,3,4,4,2,4,4,4,4,4,,1
+Développeur,Environ une fois par mois,Sur place (bureau du support),3,3,4,3,1,3,3,4,4,4,,1
+Développeur,Environ une fois par semaine,Portail GLPI,3,4,4,4,4,5,4,5,5,4,,1
+Développeur,Environ une fois par mois,Téléphone / Teams,4,4,4,4,3,2,4,4,4,3,"Support efficace dans l'ensemble, rien de particulier à signaler.",1
+Développeur,Environ une fois par mois,E-mail,4,5,4,4,3,3,3,5,5,3,,1
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,4,4,4,3,4,3,2,4,4,2,,1
+Développeur,Environ une fois par semaine,E-mail,3,3,4,4,4,3,3,3,4,3,,1
+Développeur,Rarement,Portail GLPI,2,4,3,3,3,3,5,3,4,4,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,5,3,3,4,4,4,5,4,4,4,"RAS, très satisfait du service.",1
+Développeur,Environ une fois par semaine,Portail GLPI,3,3,1,2,2,2,2,3,3,3,"Service acceptable, mais le suivi des tickets pourrait être plus régulier.",0
+Développeur,Environ une fois par semaine,Téléphone / Teams,3,3,3,3,3,3,3,2,3,3,,0
+Développeur,Environ une fois par mois,Portail GLPI,4,3,4,4,3,3,4,4,4,4,"Service de qualité, les techniciens sont courtois et compétents.",1
+Développeur,Environ une fois par mois,Portail GLPI,5,3,3,3,2,4,2,4,4,3,,1
+Développeur,Environ une fois par semaine,E-mail,4,3,4,4,5,2,5,5,4,3,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,3,3,4,4,4,4,4,4,3,Bonne prise en charge des demandes urgentes.,1
+Développeur,Environ une fois par semaine,Portail GLPI,2,2,3,3,2,4,4,3,3,2,,0
+Développeur,Plusieurs fois par semaine,Portail GLPI,2,3,4,2,3,2,3,3,2,2,Difficile de joindre le support par téléphone.,0
+Chef de projet,Environ une fois par semaine,Téléphone / Teams,2,2,4,3,3,3,3,2,3,1,Améliorer la réservation et le contrôle des salles de réunion.,0
+Développeur,Rarement,Portail GLPI,3,5,5,4,4,4,4,4,4,3,,1
+Manager fonctionnel,Rarement,Téléphone / Teams,4,4,5,3,5,3,4,3,4,3,Suggestion : envoyer des notifications automatiques à chaque changement de statut.,1
+Développeur,Environ une fois par mois,Portail GLPI,4,5,4,4,4,4,5,4,4,4,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,2,4,3,3,1,3,3,3,3,3,,0
+Développeur,Plusieurs fois par semaine,Sur place (bureau du support),4,5,4,4,4,4,5,5,5,4,,1
+Développeur,Environ une fois par semaine,E-mail,5,4,3,5,5,4,5,4,5,4,,1
+Chef de projet,Environ une fois par semaine,E-mail,3,2,2,3,2,2,4,2,2,2,,0
+Développeur,Environ une fois par mois,E-mail,3,2,3,4,4,2,3,3,4,3,Merci à l'équipe pour sa disponibilité.,1
+Développeur,Environ une fois par semaine,E-mail,5,5,4,5,5,4,3,5,5,4,Très bon accueil et réponses rapides sur le portail.,1
+Développeur,Environ une fois par semaine,Portail GLPI,4,5,4,4,3,4,5,4,4,4,Prévoir un support plus disponible en début de matinée.,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,4,5,4,2,4,2,4,4,4,3,,1
+Développeur,Rarement,Portail GLPI,2,2,2,1,3,4,2,2,2,2,"Réseau instable, coupures fréquentes du VPN.",0
+Développeur,Environ une fois par mois,Portail GLPI,3,4,4,3,3,2,5,3,3,3,,0
+Développeur,Environ une fois par semaine,Portail GLPI,4,4,5,3,4,3,5,4,4,4,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,5,3,5,5,4,4,4,5,5,3,Très bon accueil et réponses rapides sur le portail.,1
+Développeur,Rarement,Portail GLPI,3,3,4,4,3,3,4,4,4,3,Renforcer la stabilité du Wi-Fi dans les open spaces.,1
+Développeur,Environ une fois par semaine,E-mail,4,2,2,1,1,2,2,1,2,2,,0
+Développeur,Environ une fois par mois,Téléphone / Teams,5,3,4,3,2,3,4,4,4,3,Renforcer la stabilité du Wi-Fi dans les open spaces.,1
+Développeur,Environ une fois par semaine,Portail GLPI,3,3,3,3,4,4,3,3,3,3,,0
+Développeur,Environ une fois par mois,E-mail,2,1,3,1,2,2,1,2,2,2,Renforcer la stabilité du Wi-Fi dans les open spaces.,0
+Chef de projet,Environ une fois par semaine,E-mail,3,2,3,3,3,3,2,3,3,2,,0
+Développeur,Environ une fois par mois,E-mail,4,4,4,4,3,3,4,4,4,4,Renforcer la stabilité du Wi-Fi dans les open spaces.,1
+Développeur,Environ une fois par mois,Sur place (bureau du support),5,5,4,5,5,5,5,5,5,4,Renforcer la stabilité du Wi-Fi dans les open spaces.,1
+Développeur,Environ une fois par mois,Sur place (bureau du support),5,4,5,3,5,4,4,4,5,4,,1
+Développeur,Plusieurs fois par semaine,E-mail,5,3,4,5,5,4,4,4,4,4,,1
+Chef de projet,Environ une fois par mois,Téléphone / Teams,2,3,3,3,4,3,4,3,3,3,,0
+Développeur,Plusieurs fois par semaine,Portail GLPI,5,4,4,5,5,5,4,4,4,3,Mettre en place un suivi plus visible des tickets en cours.,1
+Chef de projet,Environ une fois par semaine,E-mail,5,2,3,2,3,5,4,4,4,4,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,1
+Chef de projet,Environ une fois par mois,Téléphone / Teams,2,3,3,4,2,2,2,4,4,2,Très bon accueil et réponses rapides sur le portail.,1
+Développeur,Environ une fois par mois,Portail GLPI,4,3,4,4,5,4,3,4,5,4,Mettre en place un suivi plus visible des tickets en cours.,1
+Développeur,Environ une fois par mois,Portail GLPI,3,4,3,3,4,4,5,5,4,4,,1
+Développeur,Environ une fois par mois,Portail GLPI,4,3,2,4,2,3,4,3,2,3,,0
+Développeur,Environ une fois par mois,Portail GLPI,4,3,5,3,4,4,4,3,3,2,,0
+Chef de projet,Rarement,Téléphone / Teams,4,4,5,3,4,4,3,5,5,4,"Problèmes résolus rapidement, bonne communication.",1
+Manager fonctionnel,Environ une fois par mois,E-mail,4,5,5,5,4,5,5,5,4,4,"Satisfait du support, continuez ainsi.",1
+Développeur,Environ une fois par semaine,E-mail,4,1,3,3,3,3,3,3,3,3,"Globalement correct, quelques délais de résolution à améliorer.",0
+Développeur,Environ une fois par mois,Portail GLPI,4,4,4,5,4,3,3,5,4,3,Le portail GLPI est simple à utiliser.,1
+Développeur,Environ une fois par mois,Portail GLPI,4,4,3,4,5,2,5,4,5,4,"Problèmes résolus rapidement, bonne communication.",1
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,3,5,3,2,4,4,3,3,2,,0
+Développeur,Environ une fois par semaine,E-mail,2,2,2,2,2,3,2,3,3,3,Satisfaisant sans plus.,0
+Développeur,Environ une fois par mois,Portail GLPI,5,4,5,4,3,4,4,4,4,3,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,5,3,3,4,4,3,4,4,4,3,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,2,2,4,2,2,4,3,3,3,2,Mettre en place un suivi plus visible des tickets en cours.,0
+Développeur,Environ une fois par mois,Téléphone / Teams,4,3,2,3,4,3,4,3,3,1,"Le support fait le travail, des améliorations restent possibles.",0
+Manager fonctionnel,Rarement,Téléphone / Teams,3,3,3,3,4,2,3,3,4,2,,1
+Développeur,Environ une fois par semaine,Sur place (bureau du support),5,3,3,3,3,2,4,4,4,4,Merci à l'équipe pour sa disponibilité.,1
+Chef de projet,Environ une fois par mois,E-mail,5,4,3,4,4,3,4,3,3,4,,0
+Développeur,Environ une fois par mois,Téléphone / Teams,4,3,4,4,2,4,3,4,4,3,,1
+Développeur,Environ une fois par semaine,Portail GLPI,4,3,5,3,4,4,4,5,5,3,Le portail GLPI est simple à utiliser.,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,4,2,4,4,4,3,3,4,4,,1
+Manager fonctionnel,Environ une fois par semaine,E-mail,3,2,4,4,2,3,3,3,3,4,,0
+Développeur,Environ une fois par semaine,E-mail,3,3,4,4,4,4,5,3,4,4,Très bon accueil et réponses rapides sur le portail.,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,4,4,4,5,3,3,4,5,5,4,,1
+Développeur,Environ une fois par mois,Téléphone / Teams,4,4,5,4,3,3,5,4,5,1,Prévoir un support plus disponible en début de matinée.,1
+Chef de projet,Plusieurs fois par semaine,Portail GLPI,3,3,5,4,3,5,5,4,4,4,"Problèmes résolus rapidement, bonne communication.",1
+Développeur,Plusieurs fois par semaine,E-mail,3,4,4,3,5,4,4,4,5,4,,1
+Développeur,Rarement,Téléphone / Teams,5,4,4,3,4,4,5,4,4,3,Interventions rapides et professionnelles.,1
+Chef de projet,Rarement,E-mail,4,4,5,4,4,4,5,5,5,4,,1
+Développeur,Plusieurs fois par semaine,Sur place (bureau du support),3,3,3,3,3,4,2,4,3,3,,0
+Développeur,Environ une fois par semaine,E-mail,4,3,5,2,4,3,4,4,4,4,Améliorer la réservation et le contrôle des salles de réunion.,1
+Développeur,Environ une fois par semaine,E-mail,4,4,3,3,4,4,3,3,3,2,"Service acceptable, mais le suivi des tickets pourrait être plus régulier.",0
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,2,3,3,4,4,3,3,4,2,,1
+Manager fonctionnel,Environ une fois par mois,E-mail,5,5,5,5,5,5,5,5,5,4,,1
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,3,4,3,5,4,3,3,4,3,4,"Moyennement satisfait, les délais varient beaucoup.",0
+Développeur,Environ une fois par semaine,Portail GLPI,3,4,3,2,3,3,4,3,3,2,Satisfaisant sans plus.,0
+Manager fonctionnel,Rarement,E-mail,2,3,4,4,3,3,4,3,3,3,,0
+Manager fonctionnel,Environ une fois par mois,Portail GLPI,3,2,5,2,3,3,3,3,3,2,Renforcer la stabilité du Wi-Fi dans les open spaces.,0
+Chef de projet,Environ une fois par mois,Téléphone / Teams,2,2,1,1,3,1,3,1,1,1,,0
+Chef de projet,Rarement,Portail GLPI,5,4,4,2,5,5,5,4,5,4,Bonne prise en charge des demandes urgentes.,1
+Chef de projet,Environ une fois par mois,Téléphone / Teams,4,4,5,5,3,4,5,4,3,1,,0
+Développeur,Environ une fois par semaine,Téléphone / Teams,3,5,3,4,4,2,3,4,4,1,,1
+Chef de projet,Environ une fois par mois,Portail GLPI,3,3,3,4,4,4,3,4,4,4,Le portail GLPI est simple à utiliser.,1
+Développeur,Environ une fois par semaine,E-mail,4,3,3,4,4,3,4,4,4,3,"Satisfait du support, continuez ainsi.",1
+Développeur,Environ une fois par mois,Téléphone / Teams,1,2,3,3,3,3,2,3,3,4,,0
+Développeur,Environ une fois par semaine,Portail GLPI,4,3,5,4,4,4,3,3,4,4,,1
+Développeur,Environ une fois par mois,Portail GLPI,3,4,4,2,4,3,4,4,3,4,"Moyennement satisfait, les délais varient beaucoup.",0
+Développeur,Rarement,Sur place (bureau du support),3,3,4,4,3,2,4,4,4,4,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,5,3,4,3,3,2,2,4,3,2,Satisfaisant sans plus.,0
+Développeur,Environ une fois par mois,Portail GLPI,5,3,5,4,3,4,5,5,5,4,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,3,3,3,3,4,5,3,4,5,4,,1
+Développeur,Environ une fois par mois,Portail GLPI,5,5,5,5,5,4,5,4,4,4,"Équipe réactive et à l'écoute, merci pour votre aide.",1
+Manager fonctionnel,Environ une fois par mois,Téléphone / Teams,4,5,5,5,4,4,4,4,5,4,,1
+Développeur,Rarement,Sur place (bureau du support),5,4,5,5,4,4,3,5,5,4,,1
+Développeur,Environ une fois par semaine,Portail GLPI,3,4,3,3,3,2,4,3,3,2,Mettre en place un suivi plus visible des tickets en cours.,0
+Développeur,Environ une fois par mois,Portail GLPI,4,3,2,3,4,1,3,3,3,2,,0
+Développeur,Environ une fois par mois,Portail GLPI,4,4,5,3,4,3,4,4,3,2,,0
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,4,3,4,3,3,3,3,3,3,3,"Moyennement satisfait, les délais varient beaucoup.",0
+Développeur,Plusieurs fois par semaine,Sur place (bureau du support),3,3,5,3,3,2,4,3,3,4,,0
+Développeur,Environ une fois par mois,Sur place (bureau du support),4,3,3,3,2,3,4,3,3,3,,0
+Manager fonctionnel,Environ une fois par semaine,E-mail,3,3,5,2,3,3,4,3,3,4,,0
+Développeur,Environ une fois par semaine,Portail GLPI,3,2,4,4,3,2,5,3,3,3,"Le support fait le travail, des améliorations restent possibles.",0
+Chef de projet,Rarement,Portail GLPI,3,3,3,3,4,3,3,3,3,4,,0
+Développeur,Plusieurs fois par semaine,Portail GLPI,4,4,4,3,4,3,4,4,4,4,,1
+Développeur,Environ une fois par mois,E-mail,5,3,5,5,5,3,4,5,5,4,,1
+Développeur,Plusieurs fois par semaine,Téléphone / Teams,5,5,4,4,3,5,3,5,5,4,Très bon accueil et réponses rapides sur le portail.,1
+Développeur,Environ une fois par mois,Portail GLPI,5,4,3,4,4,4,4,4,4,3,"RAS, très satisfait du service.",1
+Développeur,Environ une fois par semaine,Portail GLPI,1,1,3,2,2,3,3,1,1,2,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,0
+Développeur,Rarement,E-mail,3,3,5,4,2,2,3,4,4,4,Très bon accueil et réponses rapides sur le portail.,1
+Développeur,Rarement,Téléphone / Teams,4,2,3,3,2,1,1,3,2,3,,0
+Développeur,Rarement,Portail GLPI,4,4,3,2,4,2,4,3,3,3,"Pas de problème majeur, mais peu de retours après la clôture des tickets.",0
+Développeur,Environ une fois par semaine,Portail GLPI,3,2,4,3,2,2,3,3,3,3,"Le support fait le travail, des améliorations restent possibles.",0
+Développeur,Rarement,Portail GLPI,3,3,4,2,3,3,3,3,2,3,,0
+Développeur,Environ une fois par mois,Portail GLPI,3,5,5,4,5,4,5,5,5,4,,1
+Développeur,Rarement,E-mail,2,1,1,1,1,1,1,1,1,1,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,0
+Chef de projet,Environ une fois par mois,Portail GLPI,2,4,5,3,5,3,3,3,3,3,"Correct dans l'ensemble, peut mieux faire sur la communication.",0
+Manager fonctionnel,Rarement,E-mail,4,4,4,4,5,4,5,5,5,4,Bonne prise en charge des demandes urgentes.,1
+Développeur,Environ une fois par mois,E-mail,4,4,4,4,4,3,4,3,3,1,,0
+Développeur,Environ une fois par mois,Portail GLPI,2,3,3,3,2,1,3,3,3,4,,0
+Développeur,Environ une fois par semaine,Portail GLPI,3,3,4,2,2,4,2,3,3,2,,0
+Développeur,Environ une fois par mois,Portail GLPI,3,3,5,5,3,2,3,3,2,2,"Délais de résolution trop longs, il faut relancer plusieurs fois.",0
+Développeur,Environ une fois par mois,Portail GLPI,4,3,3,3,3,4,4,3,4,3,,1
+Développeur,Rarement,Téléphone / Teams,5,4,5,4,3,4,4,4,4,4,,1
+Développeur,Environ une fois par mois,Téléphone / Teams,3,4,5,4,4,3,4,4,4,3,,1
+Développeur,Environ une fois par mois,Portail GLPI,4,3,4,3,3,3,4,3,3,2,"Le support fait le travail, des améliorations restent possibles.",0
+Chef de projet,Environ une fois par mois,E-mail,3,1,3,1,4,1,1,2,2,2,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,0
+Développeur,Environ une fois par mois,Téléphone / Teams,4,3,3,2,4,4,3,4,3,3,,0
+Chef de projet,Plusieurs fois par semaine,Portail GLPI,5,5,5,3,3,5,3,5,5,4,,1
+Développeur,Environ une fois par semaine,E-mail,2,3,4,3,3,4,4,3,3,2,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,0
+Manager fonctionnel,Environ une fois par semaine,Téléphone / Teams,5,5,5,5,4,3,4,5,5,4,,1
+Chef de projet,Environ une fois par mois,E-mail,4,3,4,3,3,5,4,3,3,3,,0
+Développeur,Environ une fois par semaine,E-mail,3,2,4,2,3,4,4,3,3,2,"Ça dépend des demandes : certaines sont traitées vite, d'autres plus lentement.",0
+Manager fonctionnel,Rarement,E-mail,5,4,4,5,5,4,4,4,4,3,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,4,3,2,4,2,4,5,4,4,3,"Service de qualité, les techniciens sont courtois et compétents.",1
+Développeur,Plusieurs fois par semaine,Portail GLPI,3,2,4,2,3,2,3,3,2,1,Difficile de joindre le support par téléphone.,0
+Chef de projet,Environ une fois par semaine,Téléphone / Teams,4,3,5,3,5,3,5,4,4,3,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,1
+Développeur,Environ une fois par mois,Sur place (bureau du support),5,5,4,3,5,4,4,5,5,4,,1
+Chef de projet,Environ une fois par semaine,E-mail,4,3,3,4,3,4,2,3,3,3,,0
+Développeur,Environ une fois par mois,Téléphone / Teams,4,3,3,3,2,3,2,4,3,2,Prévoir un support plus disponible en début de matinée.,0
+Développeur,Environ une fois par mois,Téléphone / Teams,3,3,5,3,3,2,4,3,3,3,"Globalement correct, quelques délais de résolution à améliorer.",0
+Développeur,Rarement,Portail GLPI,1,1,2,2,2,2,2,1,1,2,Difficile de joindre le support par téléphone.,0
+Développeur,Environ une fois par mois,Portail GLPI,1,2,3,3,1,2,2,2,2,2,"Communication insuffisante, on ne sait pas où en est la demande.",0
+Développeur,Environ une fois par mois,Portail GLPI,4,5,4,5,5,3,4,4,4,4,Le portail GLPI est simple à utiliser.,1
+Développeur,Environ une fois par semaine,Portail GLPI,4,5,4,5,3,2,3,4,4,4,,1
+Développeur,Rarement,Portail GLPI,4,3,4,4,3,4,3,3,3,2,,0
+Chef de projet,Environ une fois par mois,Téléphone / Teams,3,3,4,4,2,4,4,4,4,3,"Problèmes résolus rapidement, bonne communication.",1
+Développeur,Environ une fois par semaine,E-mail,4,4,4,3,4,4,4,4,4,4,"Problèmes résolus rapidement, bonne communication.",1
+Développeur,Environ une fois par semaine,Portail GLPI,4,4,4,3,3,4,4,4,4,4,"Équipe réactive et à l'écoute, merci pour votre aide.",1
+Développeur,Environ une fois par semaine,E-mail,3,4,3,4,4,4,5,3,3,2,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,0
+Développeur,Environ une fois par semaine,Portail GLPI,4,3,3,3,3,4,2,4,4,3,,1
+Manager fonctionnel,Environ une fois par semaine,Sur place (bureau du support),4,4,5,5,4,3,4,4,4,4,,1
+Développeur,Environ une fois par semaine,E-mail,4,4,3,4,2,4,4,5,5,4,,1
+Développeur,Plusieurs fois par semaine,Portail GLPI,5,4,5,3,5,3,3,3,3,2,,0
+Manager fonctionnel,Rarement,Portail GLPI,4,4,3,4,3,3,4,4,4,4,,1
+Développeur,Environ une fois par mois,Téléphone / Teams,3,2,3,3,4,2,3,3,4,2,,1
+Chef de projet,Environ une fois par mois,E-mail,4,3,3,3,5,4,4,3,2,3,,0
+Développeur,Environ une fois par semaine,Téléphone / Teams,4,3,4,4,3,4,3,3,4,1,,1
+Développeur,Environ une fois par mois,Portail GLPI,2,2,3,3,2,3,2,3,4,3,,1
+Développeur,Environ une fois par mois,Téléphone / Teams,4,4,4,5,3,4,4,5,4,4,Les explications sont claires et le suivi est correct.,1
+Chef de projet,Plusieurs fois par semaine,Portail GLPI,3,3,3,4,3,3,3,3,3,2,"Correct dans l'ensemble, peut mieux faire sur la communication.",0
+Chef de projet,Environ une fois par mois,Portail GLPI,4,3,4,4,3,2,4,3,3,3,,0
+Développeur,Environ une fois par mois,E-mail,4,4,3,4,4,4,3,4,4,3,"Service de qualité, les techniciens sont courtois et compétents.",1
+Développeur,Environ une fois par semaine,E-mail,4,3,4,3,2,3,4,3,3,2,"Correct dans l'ensemble, peut mieux faire sur la communication.",0
+Développeur,Rarement,Portail GLPI,3,3,3,4,5,4,5,3,3,2,Suggestion : envoyer des notifications automatiques à chaque changement de statut.,0
+Développeur,Environ une fois par semaine,Portail GLPI,3,3,5,4,2,2,3,3,3,3,,0
+Manager fonctionnel,Environ une fois par semaine,Portail GLPI,5,5,5,4,4,3,4,5,5,4,,1
+Développeur,Environ une fois par semaine,Téléphone / Teams,2,1,1,2,1,1,2,1,1,2,,0
+Développeur,Environ une fois par mois,Portail GLPI,3,3,3,3,2,2,2,3,3,3,"Le support fait le travail, des améliorations restent possibles.",0
+Chef de projet,Environ une fois par mois,Portail GLPI,2,3,5,4,2,3,4,4,4,4,Bonne prise en charge des demandes urgentes.,1
+Développeur,Environ une fois par semaine,Portail GLPI,5,4,5,4,4,4,5,4,4,4,Mettre en place un suivi plus visible des tickets en cours.,1
+Développeur,Environ une fois par mois,Téléphone / Teams,3,3,4,3,2,2,5,4,4,3,"Satisfait du support, continuez ainsi.",1
+Développeur,Environ une fois par mois,Portail GLPI,4,5,5,5,4,4,4,5,4,3,,1
+Chef de projet,Environ une fois par mois,E-mail,5,1,3,3,4,2,3,2,2,2,,0
+Chef de projet,Environ une fois par mois,Portail GLPI,3,4,4,3,4,3,3,4,3,2,Mettre en place un suivi plus visible des tickets en cours.,0
+Chef de projet,Rarement,Portail GLPI,3,3,5,5,3,3,4,4,4,4,Il serait utile d'avoir une FAQ ou une base de connaissances plus complète.,1
+Développeur,Rarement,Portail GLPI,4,4,4,3,5,4,5,4,4,3,,1
+Développeur,Environ une fois par mois,Portail GLPI,3,3,3,4,5,3,4,4,3,3,"Globalement correct, quelques délais de résolution à améliorer.",0
+Développeur,Rarement,E-mail,3,2,4,3,3,2,3,3,3,3,,0
+Développeur,Environ une fois par mois,Sur place (bureau du support),4,3,5,4,3,3,4,4,4,3,,1
+Développeur,Rarement,E-mail,5,3,5,4,4,2,3,5,5,4,"Équipe réactive et à l'écoute, merci pour votre aide.",1
+Manager fonctionnel,Environ une fois par mois,E-mail,4,4,4,3,3,1,3,4,4,4,,1
+Développeur,Environ une fois par mois,E-mail,5,4,3,3,2,5,3,5,5,3,,1
+Chef de projet,Plusieurs fois par semaine,Portail GLPI,2,4,4,3,4,2,2,4,3,3,,0
+Développeur,Environ une fois par semaine,Téléphone / Teams,4,4,4,4,3,4,3,4,3,2,,0
+Développeur,Environ une fois par mois,E-mail,2,3,2,3,3,3,2,2,2,2,"Matériel vieillissant, les remplacements prennent trop de temps.",0
+Développeur,Rarement,Téléphone / Teams,3,3,2,3,3,3,3,2,2,2,Tickets clôturés sans que le problème soit réellement résolu.,0
+Développeur,Environ une fois par semaine,E-mail,5,5,4,4,5,5,4,5,5,4,,1
+Chef de projet,Environ une fois par mois,E-mail,4,3,4,4,4,4,4,4,5,4,"Support efficace dans l'ensemble, rien de particulier à signaler.",1

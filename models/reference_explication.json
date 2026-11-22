@@ -1,0 +1,43 @@
+{
+  "colonnes": [
+    "profil_Chef de projet",
+    "profil_Développeur",
+    "profil_Manager fonctionnel",
+    "frequence_Environ une fois par mois",
+    "frequence_Environ une fois par semaine",
+    "frequence_Plusieurs fois par semaine",
+    "frequence_Rarement",
+    "canal_E-mail",
+    "canal_Portail GLPI",
+    "canal_Sur place (bureau du support)",
+    "canal_Téléphone / Teams",
+    "prise_en_charge",
+    "resolution",
+    "communication",
+    "suivi",
+    "salles_reunion",
+    "reseau",
+    "materiel"
+  ],
+  "reference": [
+    0.16725352112676056,
+    0.7552816901408451,
+    0.07746478873239436,
+    0.38204225352112675,
+    0.2904929577464789,
+    0.15140845070422534,
+    0.176056338028169,
+    0.22887323943661972,
+    0.4841549295774648,
+    0.05985915492957746,
+    0.22711267605633803,
+    3.83105128215723e-17,
+    1.9077071690742126e-16,
+    -1.8451593930389926e-16,
+    -5.122076471884195e-16,
+    -4.925637362773582e-17,
+    -1.7357007849773573e-16,
+    1.9858918891182378e-16
+  ],
+  "n_train": 568
+}
